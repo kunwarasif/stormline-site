@@ -27,7 +27,8 @@
    COLOUR highlighter-yellow fields, white paper, graphite ink, red-pen accent
    TYPE Archivo wide 800 for headings, Archivo for text, Kalam for pen notes
    LAYOUT laptop: title across the top, the picture beneath on yellow; phone: title, picture, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#161513);--ink:light-dark(#1c1b19,#f1eee6);--muted:light-dark(#5d5950,#b8b2a5);--hi:#ffe83a;--field:light-dark(#ffe83a,#29250f);--fink:light-dark(#1c1b19,#f6f1dc);--rule:light-dark(#e2ded3,#35322b);--red:light-dark(#cf2a1f,#ff7466);--desk:light-dark(#22211e,#0e0e0d);--paper:light-dark(#fff,#f2f0e9)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131211);--ink:light-dark(#1c1b19,#f1eee6);--muted:light-dark(#5d5950,#b8b2a5);--hi:#ffe83a;--field:#ffe83a;--fink:#1c1b19;--rule:light-dark(#e2ded3,#35322b);--red:light-dark(#cf2a1f,#ff7466);--desk:light-dark(#22211e,#1e1d1a);--paper:light-dark(#fff,#f2f0e9);--card:light-dark(#fff,#2a2824);--cardink:light-dark(#1c1b19,#f1eee6);--cardmut:light-dark(#5d5950,#b8b2a5);--cardrule:light-dark(#d9d5ca,#45413a)}
+.hero,.contact{color-scheme:light}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
@@ -270,9 +271,9 @@ p{margin:0}a{color:inherit}ul{margin:0}
 .desk{background:var(--desk);color:#f3f0e8;border-top:0}
 .desk .sub{color:#c9c3b6}
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
-.card{background:var(--paper);color:#1c1b19;border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--card);color:var(--cardink);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:10px}
 .card p{font-size:15.5px}
-.card .tools{margin-top:auto;font-size:13.5px;color:#5d5950;border-top:1px solid #d9d5ca;padding-top:10px}
+.card .tools{margin-top:auto;font-size:13.5px;color:var(--cardmut);border-top:1px solid var(--cardrule);padding-top:10px}
 .card.lab{background:transparent;color:#f3f0e8;border:1.5px dashed #8d887c}
 .card.lab .tools{color:#c9c3b6;border-color:#4a4740}
 @media(max-width:1099px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
